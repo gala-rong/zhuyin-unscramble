@@ -45,7 +45,7 @@ scripts/table_decode.py      形碼 → 候選字（倉頡、速成、任何 .ci
 
 ## 建構過程
 
-這支 skill 是在一次對話裡從「我很容易忘記切換輸入法」這句話開始，邊做、邊測、邊修出來的。完整過程整理在 [`docs/skill-building-demo.pdf`](docs/skill-building-demo.pdf)。
+這支 skill 是在一次對話裡從「我很容易忘記切換輸入法」這句話開始，邊做、邊測、邊修出來的。完整對話紀錄在 [`docs/skill-building-demo.pdf`](docs/skill-building-demo.pdf)。
 
 ## 授權
 
